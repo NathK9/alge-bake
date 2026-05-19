@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  
+  --color-bakery-pink: #FF85A1;
+  --color-bakery-brown: #5E3023;
+  --color-bakery-green: #06D6A0;
+  --color-bakery-yellow: #FFD166;
+  --color-bakery-blue: #118AB2;
+  --color-bakery-red: #EF476F;
+  --color-bakery-bg: #FFF9F2;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bakery-bg);
+  color: var(--color-bakery-brown);
+}
+
+.brutalist-card {
+  @apply bg-white border-4 border-bakery-brown shadow-[8px_8px_0px_#5E3023] rounded-[40px];
+}
+
+.brutalist-button {
+  @apply border-4 border-bakery-brown shadow-[4px_4px_0px_#5E3023] rounded-2xl transition-all hover:translate-y-1 hover:shadow-[2px_2px_0px_#5E3023] active:translate-y-2 active:shadow-none;
+}
+
