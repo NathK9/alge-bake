@@ -1,0 +1,6 @@
+{
+  "name": "Algebra Bakery",
+  "description": "A warm, artisanal math game where players solve Year 7 algebraic equations to bake delicious pastries and cakes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
